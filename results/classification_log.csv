@@ -1,0 +1,5 @@
+timestamp,image,prediction,confidence,flag
+2025-09-06 00:34:03.596123,metal19.jpg,metal,0.9990,OK
+2025-09-06 00:34:04.701213,metal20.jpg,metal,0.9999,OK
+2025-09-06 00:34:05.784790,plastic21.jpg,plastic,0.9984,OK
+2025-09-06 00:34:06.835869,trash12.jpg,trash,0.9915,OK
